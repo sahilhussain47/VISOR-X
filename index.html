@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f172a'/%3E%3Cpath d='M4 16h5l3-8 5 16 3-8h8' fill='none' stroke='%232dd4bf' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <title>VISOR-X — Autonomous Hospital Receptionist</title>
+    <meta
+      name="description"
+      content="Voice-first autonomous AI hospital receptionist for Aarya Multi-Specialty Hospital with persistent patient journeys, clinical safety escalation, and live operations."
+    />
+    <meta property="og:title" content="VISOR-X — Autonomous Hospital Receptionist" />
+    <meta
+      property="og:description"
+      content="Voice-first autonomous AI hospital receptionist with Hindi-English code-switching, clinical red-flag escalation, and live staff operations."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('visorx_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#f4f7fa] text-slate-900 antialiased transition-colors duration-200 selection:bg-teal-100 selection:text-teal-900 dark:bg-[#070b12] dark:text-slate-100 dark:selection:bg-teal-900/60 dark:selection:text-teal-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

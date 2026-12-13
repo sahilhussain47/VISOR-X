@@ -1,0 +1,6 @@
+{
+  "name": "VISOR-X",
+  "description": "The Autonomous Hospital Receptionist — Voice-first AI front desk, persistent patient journey memory, clinical safety escalation, and live operations dashboard for Aarya Multi-Specialty Hospital.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
